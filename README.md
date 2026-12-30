@@ -12,7 +12,7 @@ Hardware Components
 - MPU6050 Accelerometer and Gyroscope
 - MAX30102 Heart Rate and SpO2 Sensor
 - NEO-6M GPS Module
-- SIM900A GSM Module
+- SIM800A GSM Module
 - Buzzer
 - LED
 - Push Button
